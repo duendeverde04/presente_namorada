@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Você ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Música sem autoplay -->
+    <audio id="musica" loop>
+        <source src="music/BK-Planos-part-Luccas-Carlos-Gigantes.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Animação dos corações -->
+    <div id="hearts"></div>
+
+    <div class="container">
+        <h1>Feliz nosso dia, amor ❤️</h1>
+        <p>Estamos juntos há <span id="dias"></span> dias!</p>
+        <img src="img/PHOTO-2025-07-26-18-31-26.jpg" alt="Nossa foto" class="foto">
+
+        <p class="mensagem">Você é a melhor parte da minha vida 💕</p>
+
+        <!-- Botão para tocar música -->
+        <button onclick="tocarMusica()">Tocar música 🎵</button>
+
+        <!-- Mensagem secreta -->
+        <button onclick="mostrarMensagem()">Clique aqui para ver algo especial 💌</button>
+        <div id="mensagem-secreta" class="oculto">
+            <h2>💖 Amor da minha vida,
+quero te agradecer por cada abraço, cada palavra de apoio e todo o amor que você me dá todos os dias. Você é, sem dúvida, a melhor coisa que já aconteceu na minha vida, e minha gratidão por ter você ao meu lado é infinita.
+
+Espero, um dia, poder retribuir todo carinho e dedicação que você tem por nós, principalmente por mim. Feliz 1 ano e 2 meses juntos!
+
+Te amo com toda a minha força, coração e alma, hoje e sempre.</h2>
+            <p>Que venham muitos e muitos dias juntos! 😍</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
